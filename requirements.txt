@@ -1,0 +1,13 @@
+opencv-python
+numpy
+matplotlib
+ultralytics
+pandas
+scikit-learn
+tensorflow
+seaborn
+pytesseract
+easyocr
+google-genai
+python-Levenshtein
+Pillow
