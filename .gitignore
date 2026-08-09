@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets / environment variables
+.env
+.env.*
+!.env.example
+
+# Model / generated artifacts
+*.pt
+*.h5
+*.keras
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
